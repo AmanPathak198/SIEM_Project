@@ -1,0 +1,29 @@
+<Events>
+    <Event>
+        <System>
+            <Provider Name="Microsoft-Windows-Security-Auditing"/>
+            <EventID>4625</EventID>
+            <TimeCreated SystemTime="2026-12-09T10:30:00Z"/>
+            <Computer>WINDOWS-LAB</Computer>
+        </System>
+        <EventData>
+            <Data Name="TargetUserName">testuser</Data>
+            <Data Name="IpAddress">192.168.1.50</Data>
+            <Data Name="LogonType">3</Data>
+        </EventData>
+    </Event>
+
+    <Event>
+        <System>
+            <Provider Name="Microsoft-Windows-Security-Auditing"/>
+            <EventID>4624</EventID>
+            <TimeCreated SystemTime="2026-12-09T10:35:00Z"/>
+            <Computer>WINDOWS-LAB</Computer>
+        </System>
+        <EventData>
+            <Data Name="TargetUserName">testuser</Data>
+            <Data Name="IpAddress">192.168.1.50</Data>
+            <Data Name="LogonType">3</Data>
+        </EventData>
+    </Event>
+</Events>
